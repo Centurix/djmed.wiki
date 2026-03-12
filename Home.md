@@ -1,1 +1,1 @@
-Welcome to the djmed wiki!
+This Wiki contains information about the Yuwell CPAP/APAP machine file formats. This data has been obtained through clean-room design observations. At no stage has any Yuwell software been reverse engineered or disassembled.
