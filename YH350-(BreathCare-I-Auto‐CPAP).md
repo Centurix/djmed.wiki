@@ -1,1 +1,1 @@
-Details
+![YH-350](examples/yh350.png)
