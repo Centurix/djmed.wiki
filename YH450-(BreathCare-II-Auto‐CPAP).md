@@ -1,1 +1,1 @@
-![YH-350](https://github.com/Centurix/djmed/blob/master/examples/yh450.png)
+![YH-450](https://github.com/Centurix/djmed/blob/master/examples/yh450.png)
