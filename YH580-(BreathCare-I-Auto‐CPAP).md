@@ -1,1 +1,1 @@
-Details
+![YH-580](https://github.com/Centurix/djmed/blob/master/examples/yh580.png)
